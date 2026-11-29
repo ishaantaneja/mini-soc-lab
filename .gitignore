@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Local enrichment output
+output/
+
+# OS
+.DS_Store
+Thumbs.db
